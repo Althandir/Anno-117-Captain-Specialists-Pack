@@ -5,13 +5,13 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Überladener Seemann</Text>
-          <LineId>1600000029</LineId> <!-- <GUID>1600000029</GUID> -->
+        <Text>Überladener Seemann</Text>
+        <LineId>1600000029</LineId> <!-- <GUID>1600000029</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>„Wir haben Fracht zu transportieren und sind keine sitzenden Gänse.“ &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000030</LineId> 
+        <Text>„Wir haben Fracht zu transportieren und sind keine sitzenden Gänse.“ &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000030</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -21,45 +21,45 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Gepanzerter Seemann</Text>
-          <LineId>1600000224</LineId> <!-- <GUID>1600000224</GUID> -->
+        <Text>Gepanzerter Seemann</Text>
+        <LineId>1600000224</LineId> <!-- <GUID>1600000224</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Opfert Stauraum für mehr Verteidigung. &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000225</LineId> 
+        <Text>Opfert Stauraum für mehr Verteidigung. &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000225</LineId>
       </Text>
     </ModOp>
   </Group>
-  
+
   <!-- Specialist CaptainArcherRange-E -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Ocumare, Adler des Meeres</Text>
-          <LineId>1600000100</LineId> <!-- <GUID>1600000100</GUID> -->
+        <Text>Ocumare, Adler des Meeres</Text>
+        <LineId>1600000100</LineId> <!-- <GUID>1600000100</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Geschwind und mit dem Blick eines Adlers ist er eine Macht, mit der man rechnen sollte. &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000101</LineId> 
+        <Text>Geschwind und mit dem Blick eines Adlers ist er eine Macht, mit der man rechnen sollte. &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000101</LineId>
       </Text>
     </ModOp>
   </Group>
-  
+
   <!-- Specialist CaptainMoreSlots-E -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Ames, Schiffsverzerrer</Text>
-          <LineId>1600000102</LineId> <!-- <GUID>1600000102</GUID> -->
+        <Text>Ames, Schiffsverzerrer</Text>
+        <LineId>1600000102</LineId> <!-- <GUID>1600000102</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Reiht Panzerung und Waren so an, dass alles irgendwie größer und mächtiger aussieht. Und auch ist. &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000103</LineId> 
+        <Text>Reiht Panzerung und Waren so an, dass alles irgendwie größer und mächtiger aussieht. Und auch ist. &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000103</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -69,13 +69,13 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Schiffsbogenschütze</Text>
-          <LineId>1600000228</LineId> <!-- <GUID>1600000228</GUID> -->
+        <Text>Schiffsbogenschütze</Text>
+        <LineId>1600000228</LineId> <!-- <GUID>1600000228</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Man weiß nicht ob er geschult wurde so gut zu treffen oder ob er einfach betrunken ist.&#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000229</LineId> 
+        <Text>Man weiß nicht ob er geschult wurde so gut zu treffen oder ob er einfach betrunken ist.&#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000229</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -85,39 +85,39 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Iacobus Garibaldus, Kaiserlicher Lieferant</Text>
-          <LineId>1600000488</LineId> <!-- <GUID>1600000488</GUID> -->
+        <Text>Iacobus Garibaldus, Kaiserlicher Lieferant</Text>
+        <LineId>1600000488</LineId> <!-- <GUID>1600000488</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>"Alle Wege führen nach Rom. Und wenn ein Weg durchs Meer führt, dann gehe ich diesen!"&#xD;Optimiert dein Schiff um Massen von Talentum zu ihren Bestimmungsorten zu liefern. &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000489</LineId> 
+        <Text>"Alle Wege führen nach Rom. Und wenn ein Weg durchs Meer führt, dann gehe ich diesen!"&#xD;Optimiert dein Schiff um Massen von Talentum zu ihren Bestimmungsorten zu liefern. &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000489</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-          <Text>Liebt es in viel befahrenen Regionen eingesetzt zu werden. (Besitze 24x Handelsrouten)</Text>
-          <LineId>1600000490</LineId> 
+        <Text>Liebt es in viel befahrenen Regionen eingesetzt zu werden. (Besitze 24x Handelsrouten)</Text>
+        <LineId>1600000490</LineId>
       </Text>
     </ModOp>
   </Group>
-  
+
   <!-- Specialist CaptainLessSlots-L -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Virodanna Cautia, Übervorsichtige Kapitänin</Text>
-          <LineId>1600000491</LineId> <!-- <GUID>1600000491</GUID> -->
+        <Text>Virodanna Cautia, Übervorsichtige Kapitänin</Text>
+        <LineId>1600000491</LineId> <!-- <GUID>1600000491</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>"Haben wir auch wirklich alles an Bord? Vergesst das vierte Ersatzsegel nicht!"&#xD;Füllt Frachtplätze mit zusätzlichen Wartungsmaterialien um Gefahren für sich und ihre Mannschaft abzuwenden. &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000492</LineId> 
+        <Text>"Haben wir auch wirklich alles an Bord? Vergesst das vierte Ersatzsegel nicht!"&#xD;Füllt Frachtplätze mit zusätzlichen Wartungsmaterialien um Gefahren für sich und ihre Mannschaft abzuwenden. &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000492</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-          <Text>Unbekannte Regionen sind ihr ein Graus. (16 Inseln entdeckt)</Text>
-          <LineId>1600000493</LineId> 
+        <Text>Unbekannte Regionen sind ihr ein Graus. (16 Inseln entdeckt)</Text>
+        <LineId>1600000493</LineId>
       </Text>
     </ModOp>
   </Group>

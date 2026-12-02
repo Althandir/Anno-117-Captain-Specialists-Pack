@@ -1,5 +1,5 @@
 <ModOps>
-<!-- Item Definition GUID: 1600000228 - 1600000229 | LineID:1600000228 - 1600000229 -->
+  <!-- Item Definition GUID: 1600000228 - 1600000229 | LineID:1600000228 - 1600000229 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -27,11 +27,11 @@
           </Effect>
           <Item>
             <Allocation>Ship</Allocation>
-            <Niche>Nautics</Niche> 
+            <Niche>Nautics</Niche>
             <ItemType>Captains</ItemType>
             <TradePrice><ModValue Insert="$TradePrice_Common"/></TradePrice>
             <BarkPool>90847</BarkPool> <!-- <GUID>90847</GUID> -->
-            <Rarity>Common</Rarity> 
+            <Rarity>Common</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -46,63 +46,63 @@
 
   <!-- Buff Definitions-->
   <Group>
-    
+
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>ShipBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000229</GUID>
-                    <Name>CaptainArcherRange-C ShipBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainArcherRange-C.png</IconFilename>
-                </Standard>
-                <HealthUpgrade>
-                  <BaseHealthUpgrade>
-                    <Value>0</Value>
-                    <Percental>1</Percental>
-                  </BaseHealthUpgrade>
-                </HealthUpgrade>
-                <VehicleUpgrade/>
-                <TradeShipUpgrade/>
-                <Text>
-                    <OasisId>1600000228</OasisId>
-                </Text>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <MovementUpgrade>
-                  <BuffBaseSpeedUpgrade>
-                    <Value>0</Value>
-                    <Percental>0</Percental>
-                  </BuffBaseSpeedUpgrade>
-                </MovementUpgrade>
-                <MaintenanceUpgrade>
-                  <WorkforceMaintenanceFactorUpgrade>
-                    <Value>0</Value>
-                    <Percental>1</Percental>
-                  </WorkforceMaintenanceFactorUpgrade>
-                  <MaintenanceFactorUpgrade>
-                    <Value>0</Value>
-                    <Percental>1</Percental>
-                  </MaintenanceFactorUpgrade>
-                </MaintenanceUpgrade>
-                <UnitUpgrade>
-                  <DistanceAttackRangeArcherModulePercentualUpgrade>
-                    <Value>15</Value>
-                    <Percental>0</Percental>
-                  </DistanceAttackRangeArcherModulePercentualUpgrade>
-                </UnitUpgrade>
-                <ItemContainerUpgrade>
-                  <SlotCountUpgrade>
-                    <Value>0</Value>
-                    <Percental>0</Percental>
-                  </SlotCountUpgrade>
-                </ItemContainerUpgrade>
-                <SellableUpgrade/>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>ShipBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000229</GUID>
+            <Name>CaptainArcherRange-C ShipBuff</Name>
+            <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainArcherRange-C.png</IconFilename>
+          </Standard>
+          <HealthUpgrade>
+            <BaseHealthUpgrade>
+              <Value>0</Value>
+              <Percental>1</Percental>
+            </BaseHealthUpgrade>
+          </HealthUpgrade>
+          <VehicleUpgrade/>
+          <TradeShipUpgrade/>
+          <Text>
+            <OasisId>1600000228</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <MovementUpgrade>
+            <BuffBaseSpeedUpgrade>
+              <Value>0</Value>
+              <Percental>0</Percental>
+            </BuffBaseSpeedUpgrade>
+          </MovementUpgrade>
+          <MaintenanceUpgrade>
+            <WorkforceMaintenanceFactorUpgrade>
+              <Value>0</Value>
+              <Percental>1</Percental>
+            </WorkforceMaintenanceFactorUpgrade>
+            <MaintenanceFactorUpgrade>
+              <Value>0</Value>
+              <Percental>1</Percental>
+            </MaintenanceFactorUpgrade>
+          </MaintenanceUpgrade>
+          <UnitUpgrade>
+            <DistanceAttackRangeArcherModulePercentualUpgrade>
+              <Value>15</Value>
+              <Percental>0</Percental>
+            </DistanceAttackRangeArcherModulePercentualUpgrade>
+          </UnitUpgrade>
+          <ItemContainerUpgrade>
+            <SlotCountUpgrade>
+              <Value>0</Value>
+              <Percental>0</Percental>
+            </SlotCountUpgrade>
+          </ItemContainerUpgrade>
+          <SellableUpgrade/>
+        </Values>
+      </Asset>
     </ModOp>
-    
+
   </Group>
 
 </ModOps>

@@ -16,43 +16,43 @@
 ###
 -->
 <ModOps>
-<!-- Common Specialists -->
-<Group>
+  <!-- Common Specialists -->
+  <Group>
     <Include File="items-common/CaptainArcherRange-C.xml" />
-</Group>
+  </Group>
 
-<!-- Rare Specialists -->
-<Group>
+  <!-- Rare Specialists -->
+  <Group>
     <Include File="items-rare/CaptainMoreSlots-R.xml" />
     <Include File="items-rare/CaptainLessSlots-R.xml"/>
-</Group>
+  </Group>
 
-<!-- Epic Specialists -->
-<Group>
+  <!-- Epic Specialists -->
+  <Group>
     <Include File="items-epic/CaptainArcherRange-E.xml" />
     <Include File="items-epic/CaptainMoreSlots-E.xml" />
-</Group>
+  </Group>
 
-<!-- Legendary Specialists -->
-<Group>
+  <!-- Legendary Specialists -->
+  <Group>
     <Include File="items-legendary/CaptainMoreSlots-L.xml" />
     <Include File="items-legendary/CaptainLessSlots-L.xml" />
-</Group>
+  </Group>
 
-<!-- Add to Pools -->
-<Include File="pools/AssetList/AssetListPool.xml" />
-<Include File="pools/RewardPool/AllItems&Specialists.xml" />
+  <!-- Add to Pools -->
+  <Include File="pools/AssetList/AssetListPool.xml" />
+  <Include File="pools/RewardPool/AllItemsSpecialists.xml" />
 
-<Include File="pools/RewardPool/Seafaring-C.xml" />
-<Include File="pools/RewardPool/Seafaring-R.xml" />
-<Include File="pools/RewardPool/Seafaring-E.xml" />
-<Include File="pools/RewardPool/Seafaring-L.xml" />
+  <Include File="pools/RewardPool/Seafaring-C.xml" />
+  <Include File="pools/RewardPool/Seafaring-R.xml" />
+  <Include File="pools/RewardPool/Seafaring-E.xml" />
+  <Include File="pools/RewardPool/Seafaring-L.xml" />
 
-<!-- Add to Traderpools --> 
-<Include File="pools/Traders/pools-common.xml" />
-<Include File="pools/Traders/pools-rare.xml" />
-<Include File="pools/Traders/pools-epic.xml" />
-<Include File="pools/Traders/pools-legendary.xml" />
+  <!-- Add to Traderpools -->
+  <Include File="pools/Traders/pools-common.xml" />
+  <Include File="pools/Traders/pools-rare.xml" />
+  <Include File="pools/Traders/pools-epic.xml" />
+  <Include File="pools/Traders/pools-legendary.xml" />
 
 
 </ModOps>
