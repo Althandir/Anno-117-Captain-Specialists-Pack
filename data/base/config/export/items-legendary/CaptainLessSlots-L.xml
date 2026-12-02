@@ -1,5 +1,5 @@
 <ModOps>
-<!-- Item Definition GUID: 1600000491 - 1600000493 | LineID:1600000491 - 1600000493 -->
+  <!-- Item Definition GUID: 1600000491 - 1600000493 | LineID:1600000491 - 1600000493 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -27,11 +27,11 @@
           </Effect>
           <Item>
             <Allocation>Ship</Allocation>
-            <Niche>Nautics</Niche> 
+            <Niche>Nautics</Niche>
             <ItemType>Captains</ItemType>
             <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
             <BarkPool>90849</BarkPool> <!-- <GUID>90849</GUID> -->
-            <Rarity>Legendary</Rarity> 
+            <Rarity>Legendary</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -42,24 +42,24 @@
 
           <ItemWithBoost>
             <BoostCondition>
-            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
-            <Values>
-              <PreConditionList>
-                <Condition>
-                  <Template>ConditionPlayerCounter</Template>
-                  <Values>
-                    <Condition/>
-                    <ConditionPlayerCounter>
-                      <PlayerCounter>IslandsDiscovered</PlayerCounter>
-                      <CounterAmount>16</CounterAmount>
-                    </ConditionPlayerCounter>
-                    <ConditionLocationProps/>
-                    <ConditionCounterProps/>
-                    <ConditionPropsComparable/>
-                  </Values>
-                </Condition>
-              </PreConditionList>
-            </Values>
+              <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+              <Values>
+                <PreConditionList>
+                  <Condition>
+                    <Template>ConditionPlayerCounter</Template>
+                    <Values>
+                      <Condition/>
+                      <ConditionPlayerCounter>
+                        <PlayerCounter>IslandsDiscovered</PlayerCounter>
+                        <CounterAmount>16</CounterAmount>
+                      </ConditionPlayerCounter>
+                      <ConditionLocationProps/>
+                      <ConditionCounterProps/>
+                      <ConditionPropsComparable/>
+                    </Values>
+                  </Condition>
+                </PreConditionList>
+              </Values>
             </BoostCondition>
             <BoostBuffs>
               <Item>
@@ -78,107 +78,107 @@
   <Group>
 
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>ShipBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000492</GUID>
-                    <Name>CaptainLessSlots-L ShipBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainLessSlots-L.png</IconFilename>
-                </Standard>
-                <HealthUpgrade>
-                  <BaseHealthUpgrade>
-                    <Value>150</Value>
-                    <Percental>1</Percental>
-                  </BaseHealthUpgrade>
-                </HealthUpgrade>
-                <VehicleUpgrade/>
-                <TradeShipUpgrade>
-                </TradeShipUpgrade>
-                <Text>
-                    <OasisId>1600000491</OasisId>
-                </Text>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <MovementUpgrade>
-                  <BuffReduceNegativeWindImpactUpgrade>
-                    <Value>25</Value>
-                    <Percental>0</Percental>
-                  </BuffReduceNegativeWindImpactUpgrade>
-                  <BuffBaseSpeedUpgrade>
-                    <Value>10</Value>
-                    <Percental>0</Percental>
-                  </BuffBaseSpeedUpgrade>
-                </MovementUpgrade>
-                <MaintenanceUpgrade>
-                  <WorkforceMaintenanceFactorUpgrade>
-                    <Value>-25</Value>
-                    <Percental>1</Percental>    
-                  </WorkforceMaintenanceFactorUpgrade>
-                </MaintenanceUpgrade>
-                <UnitUpgrade/>
-                <ItemContainerUpgrade>
-                  <SlotCountUpgrade>
-                    <Value>-3</Value>
-                    <Percental>0</Percental>
-                  </SlotCountUpgrade>
-                </ItemContainerUpgrade>
-                <SellableUpgrade/>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>ShipBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000492</GUID>
+            <Name>CaptainLessSlots-L ShipBuff</Name>
+            <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainLessSlots-L.png</IconFilename>
+          </Standard>
+          <HealthUpgrade>
+            <BaseHealthUpgrade>
+              <Value>150</Value>
+              <Percental>1</Percental>
+            </BaseHealthUpgrade>
+          </HealthUpgrade>
+          <VehicleUpgrade/>
+          <TradeShipUpgrade>
+          </TradeShipUpgrade>
+          <Text>
+            <OasisId>1600000491</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <MovementUpgrade>
+            <BuffReduceNegativeWindImpactUpgrade>
+              <Value>25</Value>
+              <Percental>0</Percental>
+            </BuffReduceNegativeWindImpactUpgrade>
+            <BuffBaseSpeedUpgrade>
+              <Value>10</Value>
+              <Percental>0</Percental>
+            </BuffBaseSpeedUpgrade>
+          </MovementUpgrade>
+          <MaintenanceUpgrade>
+            <WorkforceMaintenanceFactorUpgrade>
+              <Value>-25</Value>
+              <Percental>1</Percental>
+            </WorkforceMaintenanceFactorUpgrade>
+          </MaintenanceUpgrade>
+          <UnitUpgrade/>
+          <ItemContainerUpgrade>
+            <SlotCountUpgrade>
+              <Value>-3</Value>
+              <Percental>0</Percental>
+            </SlotCountUpgrade>
+          </ItemContainerUpgrade>
+          <SellableUpgrade/>
+        </Values>
+      </Asset>
     </ModOp>
-    
+
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>ShipBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000493</GUID>
-                    <Name>CaptainLessSlots-L Boosted ShipBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainLessSlots-L.png</IconFilename>
-                </Standard>
-                <HealthUpgrade>
-                  <BaseHealthUpgrade>
-                    <Value>200</Value>
-                    <Percental>1</Percental>
-                  </BaseHealthUpgrade>
-                </HealthUpgrade>
-                <VehicleUpgrade/>
-                <TradeShipUpgrade>
-                </TradeShipUpgrade>
-                <Text>
-                    <OasisId>1600000491</OasisId>
-                </Text>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <MovementUpgrade>
-                  <BuffReduceNegativeWindImpactUpgrade>
-                    <Value>75</Value>
-                    <Percental>0</Percental>
-                  </BuffReduceNegativeWindImpactUpgrade>
-                  <BuffBaseSpeedUpgrade>
-                    <Value>20</Value>
-                    <Percental>0</Percental>
-                  </BuffBaseSpeedUpgrade>
-                </MovementUpgrade>
-                <MaintenanceUpgrade>
-                  <WorkforceMaintenanceFactorUpgrade>
-                    <Value>-75</Value>
-                    <Percental>1</Percental>    
-                  </WorkforceMaintenanceFactorUpgrade>
-                </MaintenanceUpgrade>
-                <UnitUpgrade/>
-                <ItemContainerUpgrade>
-                  <SlotCountUpgrade>
-                    <Value>-3</Value>
-                    <Percental>0</Percental>
-                  </SlotCountUpgrade>
-                </ItemContainerUpgrade>
-                <SellableUpgrade/>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>ShipBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000493</GUID>
+            <Name>CaptainLessSlots-L Boosted ShipBuff</Name>
+            <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainLessSlots-L.png</IconFilename>
+          </Standard>
+          <HealthUpgrade>
+            <BaseHealthUpgrade>
+              <Value>200</Value>
+              <Percental>1</Percental>
+            </BaseHealthUpgrade>
+          </HealthUpgrade>
+          <VehicleUpgrade/>
+          <TradeShipUpgrade>
+          </TradeShipUpgrade>
+          <Text>
+            <OasisId>1600000491</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <MovementUpgrade>
+            <BuffReduceNegativeWindImpactUpgrade>
+              <Value>75</Value>
+              <Percental>0</Percental>
+            </BuffReduceNegativeWindImpactUpgrade>
+            <BuffBaseSpeedUpgrade>
+              <Value>20</Value>
+              <Percental>0</Percental>
+            </BuffBaseSpeedUpgrade>
+          </MovementUpgrade>
+          <MaintenanceUpgrade>
+            <WorkforceMaintenanceFactorUpgrade>
+              <Value>-75</Value>
+              <Percental>1</Percental>
+            </WorkforceMaintenanceFactorUpgrade>
+          </MaintenanceUpgrade>
+          <UnitUpgrade/>
+          <ItemContainerUpgrade>
+            <SlotCountUpgrade>
+              <Value>-3</Value>
+              <Percental>0</Percental>
+            </SlotCountUpgrade>
+          </ItemContainerUpgrade>
+          <SellableUpgrade/>
+        </Values>
+      </Asset>
     </ModOp>
 
   </Group>

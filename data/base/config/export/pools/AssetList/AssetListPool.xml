@@ -1,30 +1,30 @@
 <ModOps>
-    
-<!-- Add to AssetList -->
-<Group>
+
+  <!-- Add to AssetList -->
+  <Group>
     <ModOp Type="add" GUID="113059" Path="/Values/AssetPool/AssetList">
-    <Item>
+      <Item>
         <Asset>1600000029</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000100</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000102</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000224</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000228</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000488</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000491</Asset>
-    </Item>
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>

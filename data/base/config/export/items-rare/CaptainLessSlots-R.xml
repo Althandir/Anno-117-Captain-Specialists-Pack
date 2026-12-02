@@ -1,5 +1,5 @@
 <ModOps>
-<!-- Item Definition GUID: 1600000224 - 1600000225 | LineID:1600000224 - 1600000225 -->
+  <!-- Item Definition GUID: 1600000224 - 1600000225 | LineID:1600000224 - 1600000225 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -27,11 +27,11 @@
           </Effect>
           <Item>
             <Allocation>Ship</Allocation>
-            <Niche>Nautics</Niche> 
+            <Niche>Nautics</Niche>
             <ItemType>Captains</ItemType>
             <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
             <BarkPool>83369</BarkPool> <!-- <GUID>83369</GUID> -->
-            <Rarity>Rare</Rarity> 
+            <Rarity>Rare</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -46,49 +46,49 @@
 
   <!-- Buff Definitions-->
   <Group>
-    
+
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>ShipBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000225</GUID>
-                    <Name>CaptainLessSlots-R ShipBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainLessSlots-R.png</IconFilename>
-                </Standard>
-                <HealthUpgrade>
-                  <BaseHealthUpgrade>
-                    <Value>75</Value>
-                    <Percental>1</Percental>
-                  </BaseHealthUpgrade>
-                </HealthUpgrade>
-                <VehicleUpgrade/>
-                <TradeShipUpgrade/>
-                <Text>
-                    <OasisId>1600000224</OasisId>
-                </Text>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <MovementUpgrade>
-                  <BuffBaseSpeedUpgrade>
-                    <Value>0</Value>
-                    <Percental>0</Percental>
-                  </BuffBaseSpeedUpgrade>
-                </MovementUpgrade>
-                <MaintenanceUpgrade/>
-                <UnitUpgrade/>
-                <ItemContainerUpgrade>
-                  <SlotCountUpgrade>
-                    <Value>-1</Value>
-                    <Percental>0</Percental>
-                  </SlotCountUpgrade>
-                </ItemContainerUpgrade>
-                <SellableUpgrade/>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>ShipBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000225</GUID>
+            <Name>CaptainLessSlots-R ShipBuff</Name>
+            <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainLessSlots-R.png</IconFilename>
+          </Standard>
+          <HealthUpgrade>
+            <BaseHealthUpgrade>
+              <Value>75</Value>
+              <Percental>1</Percental>
+            </BaseHealthUpgrade>
+          </HealthUpgrade>
+          <VehicleUpgrade/>
+          <TradeShipUpgrade/>
+          <Text>
+            <OasisId>1600000224</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <MovementUpgrade>
+            <BuffBaseSpeedUpgrade>
+              <Value>0</Value>
+              <Percental>0</Percental>
+            </BuffBaseSpeedUpgrade>
+          </MovementUpgrade>
+          <MaintenanceUpgrade/>
+          <UnitUpgrade/>
+          <ItemContainerUpgrade>
+            <SlotCountUpgrade>
+              <Value>-1</Value>
+              <Percental>0</Percental>
+            </SlotCountUpgrade>
+          </ItemContainerUpgrade>
+          <SellableUpgrade/>
+        </Values>
+      </Asset>
     </ModOp>
-    
+
   </Group>
 
 </ModOps>

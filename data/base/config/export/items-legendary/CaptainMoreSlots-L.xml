@@ -1,5 +1,5 @@
 <ModOps>
-<!-- Item Definition GUID: 1600000488 - 1600000490 | LineID:1600000488 - 1600000490 -->
+  <!-- Item Definition GUID: 1600000488 - 1600000490 | LineID:1600000488 - 1600000490 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -27,11 +27,11 @@
           </Effect>
           <Item>
             <Allocation>Ship</Allocation>
-            <Niche>Nautics</Niche> 
+            <Niche>Nautics</Niche>
             <ItemType>Captains</ItemType>
             <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
             <BarkPool>83318</BarkPool> <!-- <GUID>83318</GUID> -->
-            <Rarity>Legendary</Rarity> 
+            <Rarity>Legendary</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -74,105 +74,105 @@
   <Group>
 
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>ShipBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000489</GUID>
-                    <Name>CaptainMoreSlots-L ShipBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainMoreSlots-L.png</IconFilename>
-                </Standard>
-                <HealthUpgrade>
-                  <BaseHealthUpgrade>
-                    <Value>25</Value>
-                    <Percental>1</Percental>
-                  </BaseHealthUpgrade>
-                </HealthUpgrade>
-                <VehicleUpgrade/>
-                <TradeShipUpgrade>
-                  <LoadingSpeedUpgrade>
-                    <Value>25</Value>
-                    <Percental>1</Percental>
-                  </LoadingSpeedUpgrade>
-                </TradeShipUpgrade>
-                <Text>
-                    <OasisId>1600000488</OasisId>
-                </Text>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <MovementUpgrade>
-                  <BuffReduceCargoImpactUpgrade>
-                    <Value>25</Value>
-                    <Percental>0</Percental>
-                  </BuffReduceCargoImpactUpgrade>			
-                  <BuffTransferSpeedUpgrade>
-                    <Value>10</Value>
-                    <Percental>1</Percental>
-                  </BuffTransferSpeedUpgrade>
-                </MovementUpgrade>
-                <MaintenanceUpgrade/>
-                <UnitUpgrade/>
-                <ItemContainerUpgrade>
-                  <SlotCountUpgrade>
-                    <Value>3</Value>
-                    <Percental>0</Percental>
-                  </SlotCountUpgrade>
-                </ItemContainerUpgrade>
-                <SellableUpgrade/>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>ShipBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000489</GUID>
+            <Name>CaptainMoreSlots-L ShipBuff</Name>
+            <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainMoreSlots-L.png</IconFilename>
+          </Standard>
+          <HealthUpgrade>
+            <BaseHealthUpgrade>
+              <Value>25</Value>
+              <Percental>1</Percental>
+            </BaseHealthUpgrade>
+          </HealthUpgrade>
+          <VehicleUpgrade/>
+          <TradeShipUpgrade>
+            <LoadingSpeedUpgrade>
+              <Value>25</Value>
+              <Percental>1</Percental>
+            </LoadingSpeedUpgrade>
+          </TradeShipUpgrade>
+          <Text>
+            <OasisId>1600000488</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <MovementUpgrade>
+            <BuffReduceCargoImpactUpgrade>
+              <Value>25</Value>
+              <Percental>0</Percental>
+            </BuffReduceCargoImpactUpgrade>
+            <BuffTransferSpeedUpgrade>
+              <Value>10</Value>
+              <Percental>1</Percental>
+            </BuffTransferSpeedUpgrade>
+          </MovementUpgrade>
+          <MaintenanceUpgrade/>
+          <UnitUpgrade/>
+          <ItemContainerUpgrade>
+            <SlotCountUpgrade>
+              <Value>3</Value>
+              <Percental>0</Percental>
+            </SlotCountUpgrade>
+          </ItemContainerUpgrade>
+          <SellableUpgrade/>
+        </Values>
+      </Asset>
     </ModOp>
-    
+
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>ShipBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000490</GUID>
-                    <Name>CaptainMoreSlots-L Boosted ShipBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainMoreSlots-L.png</IconFilename>
-                </Standard>
-                <HealthUpgrade>
-                  <BaseHealthUpgrade>
-                    <Value>50</Value>
-                    <Percental>1</Percental>
-                  </BaseHealthUpgrade>
-                </HealthUpgrade>
-                <VehicleUpgrade/>
-                <TradeShipUpgrade>
-                  <LoadingSpeedUpgrade>
-                    <Value>100</Value>
-                    <Percental>1</Percental>
-                  </LoadingSpeedUpgrade>
-                </TradeShipUpgrade>
-                <Text>
-                    <OasisId>1600000488</OasisId>
-                </Text>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <MovementUpgrade>
-                  <BuffReduceCargoImpactUpgrade>
-                    <Value>75</Value>
-                    <Percental>0</Percental>
-                  </BuffReduceCargoImpactUpgrade>
-                  <BuffTransferSpeedUpgrade>
-                    <Value>25</Value>
-                    <Percental>1</Percental>
-                  </BuffTransferSpeedUpgrade>
-                </MovementUpgrade>
-                <MaintenanceUpgrade/>
-                <UnitUpgrade/>
-                <ItemContainerUpgrade>
-                  <SlotCountUpgrade>
-                    <Value>3</Value>
-                    <Percental>0</Percental>
-                  </SlotCountUpgrade>
-                </ItemContainerUpgrade>
-                <SellableUpgrade/>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>ShipBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000490</GUID>
+            <Name>CaptainMoreSlots-L Boosted ShipBuff</Name>
+            <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainMoreSlots-L.png</IconFilename>
+          </Standard>
+          <HealthUpgrade>
+            <BaseHealthUpgrade>
+              <Value>50</Value>
+              <Percental>1</Percental>
+            </BaseHealthUpgrade>
+          </HealthUpgrade>
+          <VehicleUpgrade/>
+          <TradeShipUpgrade>
+            <LoadingSpeedUpgrade>
+              <Value>100</Value>
+              <Percental>1</Percental>
+            </LoadingSpeedUpgrade>
+          </TradeShipUpgrade>
+          <Text>
+            <OasisId>1600000488</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <MovementUpgrade>
+            <BuffReduceCargoImpactUpgrade>
+              <Value>75</Value>
+              <Percental>0</Percental>
+            </BuffReduceCargoImpactUpgrade>
+            <BuffTransferSpeedUpgrade>
+              <Value>25</Value>
+              <Percental>1</Percental>
+            </BuffTransferSpeedUpgrade>
+          </MovementUpgrade>
+          <MaintenanceUpgrade/>
+          <UnitUpgrade/>
+          <ItemContainerUpgrade>
+            <SlotCountUpgrade>
+              <Value>3</Value>
+              <Percental>0</Percental>
+            </SlotCountUpgrade>
+          </ItemContainerUpgrade>
+          <SellableUpgrade/>
+        </Values>
+      </Asset>
     </ModOp>
 
   </Group>

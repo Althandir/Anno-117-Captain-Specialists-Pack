@@ -5,13 +5,13 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Marin surchargé</Text>
-          <LineId>1600000029</LineId> <!-- <GUID>1600000029</GUID> -->
+        <Text>Marin surchargé</Text>
+        <LineId>1600000029</LineId> <!-- <GUID>1600000029</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>"Nous avons du fret à transporter et nous ne sommes pas des canards assis." &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000030</LineId> 
+        <Text>"Nous avons du fret à transporter et nous ne sommes pas des canards assis." &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000030</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -21,45 +21,45 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Marin en armure</Text>
-          <LineId>1600000224</LineId> <!-- <GUID>1600000224</GUID> -->
+        <Text>Marin en armure</Text>
+        <LineId>1600000224</LineId> <!-- <GUID>1600000224</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Sacrifie l'espace de stockage au profit d'une meilleure défense. &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000225</LineId> 
+        <Text>Sacrifie l'espace de stockage au profit d'une meilleure défense. &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000225</LineId>
       </Text>
     </ModOp>
   </Group>
-  
+
   <!-- Specialist CaptainArcherRange-E -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Ocumare, l'aigle de la mer</Text>
-          <LineId>1600000100</LineId> <!-- <GUID>1600000100</GUID> -->
+        <Text>Ocumare, l'aigle de la mer</Text>
+        <LineId>1600000100</LineId> <!-- <GUID>1600000100</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Rapide et doté d'un œil de lynx, c'est une force avec laquelle il faut compter. &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000101</LineId> 
+        <Text>Rapide et doté d'un œil de lynx, c'est une force avec laquelle il faut compter. &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000101</LineId>
       </Text>
     </ModOp>
-  </Group>  
-  
+  </Group>
+
   <!-- Specialist CaptainMoreSlots-E -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Ames, Distorsionneur de vaisseaux</Text>
-          <LineId>1600000102</LineId> <!-- <GUID>1600000102</GUID> -->
+        <Text>Ames, Distorsionneur de vaisseaux</Text>
+        <LineId>1600000102</LineId> <!-- <GUID>1600000102</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Dispose les armures et les marchandises de manière à ce que tout semble plus grand et plus imposant. Et cela devient effectivement le cas. &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000103</LineId> 
+        <Text>Dispose les armures et les marchandises de manière à ce que tout semble plus grand et plus imposant. Et cela devient effectivement le cas. &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000103</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -69,13 +69,13 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Ship Archer</Text>
-          <LineId>1600000228</LineId> <!-- <GUID>1600000228</GUID> -->
+        <Text>Ship Archer</Text>
+        <LineId>1600000228</LineId> <!-- <GUID>1600000228</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>It's unclear whether he was trained to aim so well or if he's just drunk. &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000229</LineId> 
+        <Text>It's unclear whether he was trained to aim so well or if he's just drunk. &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000229</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -85,18 +85,18 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Iacobus Garibaldus, Imperial Purveyor</Text>
-          <LineId>1600000488</LineId> <!-- <GUID>1600000488</GUID> -->
+        <Text>Iacobus Garibaldus, Imperial Purveyor</Text>
+        <LineId>1600000488</LineId> <!-- <GUID>1600000488</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>“All roads lead to Rome. And if one of those roads goes through the sea, then I'll take it!”&#xD;Optimizes your ship to deliver massive amounts of Talentum to their destinations. &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000489</LineId> 
+        <Text>“All roads lead to Rome. And if one of those roads goes through the sea, then I'll take it!”&#xD;Optimizes your ship to deliver massive amounts of Talentum to their destinations. &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000489</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-          <Text>He loves being deployed in busy parts of the world. (Own 24x Trade Routes)</Text>
-          <LineId>1600000490</LineId> 
+        <Text>He loves being deployed in busy parts of the world. (Own 24x Trade Routes)</Text>
+        <LineId>1600000490</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -106,18 +106,18 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Virodanna Cautia, Overcautious Captain</Text>
-          <LineId>1600000491</LineId> <!-- <GUID>1600000491</GUID> -->
+        <Text>Virodanna Cautia, Overcautious Captain</Text>
+        <LineId>1600000491</LineId> <!-- <GUID>1600000491</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>“Do we really have everything on board? Don't forget the fourth spare sail!”&#xD;Fills cargo spaces with additional maintenance supplies to avoid putting herself and her crew in danger. &#xD;(Altdolphin-Captains-Pack)</Text>
-          <LineId>1600000492</LineId> 
+        <Text>“Do we really have everything on board? Don't forget the fourth spare sail!”&#xD;Fills cargo spaces with additional maintenance supplies to avoid putting herself and her crew in danger. &#xD;(Altdolphin-Captains-Pack)</Text>
+        <LineId>1600000492</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-          <Text>She hates unfamiliar places. (16 Islands discovered)</Text>
-          <LineId>1600000493</LineId> 
+        <Text>She hates unfamiliar places. (16 Islands discovered)</Text>
+        <LineId>1600000493</LineId>
       </Text>
     </ModOp>
   </Group>
