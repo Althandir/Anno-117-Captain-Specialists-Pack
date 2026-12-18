@@ -92,9 +92,6 @@
               <Percental>1</Percental>
             </BaseHealthUpgrade>
           </HealthUpgrade>
-          <VehicleUpgrade/>
-          <TradeShipUpgrade>
-          </TradeShipUpgrade>
           <Text>
             <OasisId>1600000491</OasisId>
           </Text>
@@ -117,14 +114,12 @@
               <Percental>1</Percental>
             </WorkforceMaintenanceFactorUpgrade>
           </MaintenanceUpgrade>
-          <UnitUpgrade/>
           <ItemContainerUpgrade>
             <SlotCountUpgrade>
               <Value>-3</Value>
               <Percental>0</Percental>
             </SlotCountUpgrade>
           </ItemContainerUpgrade>
-          <SellableUpgrade/>
         </Values>
       </Asset>
     </ModOp>
@@ -144,9 +139,6 @@
               <Percental>1</Percental>
             </BaseHealthUpgrade>
           </HealthUpgrade>
-          <VehicleUpgrade/>
-          <TradeShipUpgrade>
-          </TradeShipUpgrade>
           <Text>
             <OasisId>1600000491</OasisId>
           </Text>
@@ -169,14 +161,12 @@
               <Percental>1</Percental>
             </WorkforceMaintenanceFactorUpgrade>
           </MaintenanceUpgrade>
-          <UnitUpgrade/>
           <ItemContainerUpgrade>
             <SlotCountUpgrade>
               <Value>-3</Value>
               <Percental>0</Percental>
             </SlotCountUpgrade>
           </ItemContainerUpgrade>
-          <SellableUpgrade/>
         </Values>
       </Asset>
     </ModOp>

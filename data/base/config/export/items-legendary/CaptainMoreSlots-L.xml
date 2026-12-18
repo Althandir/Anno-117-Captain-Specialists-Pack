@@ -88,7 +88,6 @@
               <Percental>1</Percental>
             </BaseHealthUpgrade>
           </HealthUpgrade>
-          <VehicleUpgrade/>
           <TradeShipUpgrade>
             <LoadingSpeedUpgrade>
               <Value>25</Value>
@@ -111,15 +110,12 @@
               <Percental>1</Percental>
             </BuffTransferSpeedUpgrade>
           </MovementUpgrade>
-          <MaintenanceUpgrade/>
-          <UnitUpgrade/>
           <ItemContainerUpgrade>
             <SlotCountUpgrade>
               <Value>3</Value>
               <Percental>0</Percental>
             </SlotCountUpgrade>
           </ItemContainerUpgrade>
-          <SellableUpgrade/>
         </Values>
       </Asset>
     </ModOp>
@@ -139,7 +135,6 @@
               <Percental>1</Percental>
             </BaseHealthUpgrade>
           </HealthUpgrade>
-          <VehicleUpgrade/>
           <TradeShipUpgrade>
             <LoadingSpeedUpgrade>
               <Value>100</Value>
@@ -162,15 +157,12 @@
               <Percental>1</Percental>
             </BuffTransferSpeedUpgrade>
           </MovementUpgrade>
-          <MaintenanceUpgrade/>
-          <UnitUpgrade/>
           <ItemContainerUpgrade>
             <SlotCountUpgrade>
               <Value>3</Value>
               <Percental>0</Percental>
             </SlotCountUpgrade>
           </ItemContainerUpgrade>
-          <SellableUpgrade/>
         </Values>
       </Asset>
     </ModOp>

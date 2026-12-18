@@ -62,24 +62,18 @@
               <Percental>1</Percental>
             </BaseHealthUpgrade>
           </HealthUpgrade>
-          <VehicleUpgrade/>
-          <TradeShipUpgrade/>
           <Text>
             <OasisId>1600000102</OasisId>
           </Text>
           <Buff>
             <SourceCategory>Item</SourceCategory>
           </Buff>
-          <MovementUpgrade/>
-          <MaintenanceUpgrade/>
-          <UnitUpgrade/>
           <ItemContainerUpgrade>
             <SlotCountUpgrade>
               <Value>2</Value>
               <Percental>0</Percental>
             </SlotCountUpgrade>
           </ItemContainerUpgrade>
-          <SellableUpgrade/>
         </Values>
       </Asset>
     </ModOp>
