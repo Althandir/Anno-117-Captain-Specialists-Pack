@@ -30,7 +30,7 @@
             <Niche>Nautics</Niche>
             <ItemType>Captains</ItemType>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
-            <BarkPool>90845</BarkPool> <!-- <GUID>90845</GUID> -->
+            <BarkPool>90845</BarkPool> 
             <Rarity>Epic</Rarity>
           </Item>
           <Locked>
