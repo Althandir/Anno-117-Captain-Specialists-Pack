@@ -94,10 +94,10 @@
       <LineId>1600000493</LineId>
     </Text>
 
-    <!-- Specialist CaptainArcherRange-C -->
+    <!-- Specialist CaptainConeKata-C -->
     <!-- Title -->
     <Text>
-      <Text>Ship Archer</Text>
+      <Text>CaptainConeKata-C</Text>
       <LineId>1600001428</LineId> 
     </Text>
     <!-- Description -->
@@ -106,10 +106,10 @@
       <LineId>1600001429</LineId>
     </Text>
 
-    <!-- Specialist CaptainArcherRange-C -->
+    <!-- Specialist CaptainConeScorp-C -->
     <!-- Title -->
     <Text>
-      <Text>Ship Archer</Text>
+      <Text>CaptainConeScorp-C</Text>
       <LineId>1600001430</LineId> 
     </Text>
     <!-- Description -->
@@ -118,6 +118,29 @@
       <LineId>1600001431</LineId>
     </Text>
 
+    <!-- Specialist CaptainConeFRKata-E -->
+    <!-- Title -->
+    <Text>
+      <Text>CaptainConeFRKata-E, </Text>
+      <LineId>1600001432</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"What? Missed? Then fire again!" &#xD;(Altdolphin-Captains-Pack)</Text>
+      <LineId>1600001433</LineId>
+    </Text>
+
+    <!-- Specialist CaptainConeFRScorp-E -->
+    <!-- Title -->
+    <Text>
+      <Text>CaptainConeFRScorp-E, </Text>
+      <LineId>1600001434</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Every shot not fired is a wasted opporunitity!" &#xD;(Altdolphin-Captains-Pack)</Text>
+      <LineId>1600001435</LineId>
+    </Text>
 
   </ModOp>
 </ModOps>
