@@ -52,7 +52,7 @@
     <!-- Title -->
     <Text>
       <Text>Schiffsbogenschütze</Text>
-      <LineId>1600000228</LineId> 
+      <LineId>1600000228</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -81,7 +81,7 @@
     <!-- Title -->
     <Text>
       <Text>Virodanna Cautia, Übervorsichtige Kapitänin</Text>
-      <LineId>1600000491</LineId> 
+      <LineId>1600000491</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -93,6 +93,56 @@
       <Text>Unbekannte Regionen sind ihr ein Graus. (16 Inseln entdeckt)</Text>
       <LineId>1600000493</LineId>
     </Text>
+
+    <!-- Specialist CaptainConeKata-C -->
+    <!-- Title -->
+    <Text>
+      <Text>Katapultdreherin</Text>
+      <LineId>1600001428</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Dreaht das Katapult ein bisschen weiter &#xD;(Altdolphin-Captains-Pack)</Text>
+      <LineId>1600001429</LineId>
+    </Text>
+
+    <!-- Specialist CaptainConeScorp-C -->
+    <!-- Title -->
+    <Text>
+      <Text>Scorpionausrichter</Text>
+      <LineId>1600001430</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Bringt die Scorpione in Stellung. &#xD;(Altdolphin-Captains-Pack)</Text>
+      <LineId>1600001431</LineId>
+    </Text>
+
+    <!-- Specialist CaptainConeFRKata-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Davidus Minimus, Unpräziser Schleuderer</Text>
+      <LineId>1600001432</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Wie? Daneben? Dann feuert nochmal!" &#xD;(Altdolphin-Captains-Pack)</Text>
+      <LineId>1600001433</LineId>
+    </Text>
+
+    <!-- Specialist CaptainConeFRScorp-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Massia Icta, Niederhalterin</Text>
+      <LineId>1600001434</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Jeder nicht abgefeuerte Pfeil ist eine verschwendete Gelegenheit!" &#xD;(Altdolphin-Captains-Pack)</Text>
+      <LineId>1600001435</LineId>
+    </Text>
+
   </ModOp>
 </ModOps>
+
 

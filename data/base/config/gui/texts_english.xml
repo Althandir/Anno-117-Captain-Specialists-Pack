@@ -97,31 +97,31 @@
     <!-- Specialist CaptainConeKata-C -->
     <!-- Title -->
     <Text>
-      <Text>CaptainConeKata-C</Text>
+      <Text>Catapult Operator</Text>
       <LineId>1600001428</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>It's unclear whether he was trained to aim so well or if he's just drunk. &#xD;(Altdolphin-Captains-Pack)</Text>
+      <Text>Turns around the catapult more. &#xD;(Altdolphin-Captains-Pack)</Text>
       <LineId>1600001429</LineId>
     </Text>
 
     <!-- Specialist CaptainConeScorp-C -->
     <!-- Title -->
     <Text>
-      <Text>CaptainConeScorp-C</Text>
+      <Text>Scorpion Aligner</Text>
       <LineId>1600001430</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>It's unclear whether he was trained to aim so well or if he's just drunk. &#xD;(Altdolphin-Captains-Pack)</Text>
+      <Text>Helps with aligning the scorpions. &#xD;(Altdolphin-Captains-Pack)</Text>
       <LineId>1600001431</LineId>
     </Text>
 
     <!-- Specialist CaptainConeFRKata-E -->
     <!-- Title -->
     <Text>
-      <Text>CaptainConeFRKata-E, </Text>
+      <Text>Davidus Minimus, Unprecise Slinger</Text>
       <LineId>1600001432</LineId> 
     </Text>
     <!-- Description -->
@@ -133,12 +133,12 @@
     <!-- Specialist CaptainConeFRScorp-E -->
     <!-- Title -->
     <Text>
-      <Text>CaptainConeFRScorp-E, </Text>
+      <Text>Massia Icta, Suppressionista</Text>
       <LineId>1600001434</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Every shot not fired is a wasted opporunitity!" &#xD;(Altdolphin-Captains-Pack)</Text>
+      <Text>"Every arrow not fired is a wasted opporunitity!" &#xD;(Altdolphin-Captains-Pack)</Text>
       <LineId>1600001435</LineId>
     </Text>
 
