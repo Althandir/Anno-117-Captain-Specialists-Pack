@@ -30,7 +30,7 @@
             <Niche>Nautics</Niche>
             <ItemType>Captains</ItemType>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
-            <BarkPool>90845</BarkPool> <!-- <GUID>90845</GUID> -->
+            <BarkPool>90845</BarkPool> 
             <Rarity>Epic</Rarity>
           </Item>
           <Locked>
@@ -56,9 +56,6 @@
             <Name>CaptainArcherRange-E ShipBuff</Name>
             <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainArcherRange-E.png</IconFilename>
           </Standard>
-          <HealthUpgrade/>
-          <VehicleUpgrade/>
-          <TradeShipUpgrade/>
           <Text>
             <OasisId>1600000100</OasisId>
           </Text>
@@ -71,15 +68,12 @@
               <Percental>0</Percental>
             </BuffBaseSpeedUpgrade>
           </MovementUpgrade>
-          <MaintenanceUpgrade/>
           <UnitUpgrade>
             <DistanceAttackRangeArcherModulePercentualUpgrade>
               <Value>40</Value>
               <Percental>0</Percental>
             </DistanceAttackRangeArcherModulePercentualUpgrade>
           </UnitUpgrade>
-          <ItemContainerUpgrade/>
-          <SellableUpgrade/>
         </Values>
       </Asset>
     </ModOp>

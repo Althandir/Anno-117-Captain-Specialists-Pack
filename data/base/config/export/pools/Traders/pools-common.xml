@@ -9,6 +9,12 @@
     <ModOp Type="add" GUID="83448,83460,83464,83468,83476,83472,83480,174421,174398,174406" Path="/Values/RewardPool/ItemsPool">
       <Item>
         <ItemLink>1600000228</ItemLink>
+      </Item>      
+      <Item>
+        <ItemLink>1600001428</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001430</ItemLink>
       </Item>
     </ModOp>
   </Group>

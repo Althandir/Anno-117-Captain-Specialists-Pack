@@ -1,43 +1,25 @@
 <!-- 
 # By Althandir / Altdolphin (Discord: althandir)
-# NOTE: 
-# GUIDs might be all over the place (not outside of my Range but inside this mod) due to my experiments all the time
-# or my stupid brain getting new Ideas all the time and never finishing something >~<
-
-###  
-#   GUID-Ranges:  
-#   1600000029 - 1600000030 
-#   1600000224 - 1600000225
-#   1600000100 - 1600000103
-#   1600000228 - 1600000229
-#   1600000488 - 1600000490 
-#   1600000491 - 1600000493
-#
-###
 -->
 <ModOps>
   <!-- Common Specialists -->
-  <Group>
-    <Include File="items-common/CaptainArcherRange-C.xml" />
-  </Group>
+  <Include File="items-common/CaptainArcherRange-C.xml" />
+  <Include File="items-common/CaptainConeKata-C.xml" />
+  <Include File="items-common/CaptainConeScorp-C.xml"/>
 
   <!-- Rare Specialists -->
-  <Group>
-    <Include File="items-rare/CaptainMoreSlots-R.xml" />
-    <Include File="items-rare/CaptainLessSlots-R.xml"/>
-  </Group>
+  <Include File="items-rare/CaptainMoreSlots-R.xml" />
+  <Include File="items-rare/CaptainLessSlots-R.xml"/>
 
   <!-- Epic Specialists -->
-  <Group>
-    <Include File="items-epic/CaptainArcherRange-E.xml" />
-    <Include File="items-epic/CaptainMoreSlots-E.xml" />
-  </Group>
+  <Include File="items-epic/CaptainArcherRange-E.xml" />
+  <Include File="items-epic/CaptainMoreSlots-E.xml" />
+  <Include File="items-epic/CaptainConeFRKata-E.xml" />
+  <Include File="items-epic/CaptainConeFRScorp-E.xml"/>
 
   <!-- Legendary Specialists -->
-  <Group>
-    <Include File="items-legendary/CaptainMoreSlots-L.xml" />
-    <Include File="items-legendary/CaptainLessSlots-L.xml" />
-  </Group>
+  <Include File="items-legendary/CaptainMoreSlots-L.xml" />
+  <Include File="items-legendary/CaptainLessSlots-L.xml" />
 
   <!-- Add to Pools -->
   <Include File="pools/AssetList/AssetListPool.xml" />
@@ -53,6 +35,5 @@
   <Include File="pools/Traders/pools-rare.xml" />
   <Include File="pools/Traders/pools-epic.xml" />
   <Include File="pools/Traders/pools-legendary.xml" />
-
 
 </ModOps>

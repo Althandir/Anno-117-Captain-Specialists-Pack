@@ -1,0 +1,86 @@
+<ModOps>
+  <!-- Item Definition GUID: 1600001432 - 1600001433 | LineID:1600001432 - 1600001433 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001432</GUID>
+            <Name>CaptainConeFRKata-E</Name>
+            <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainConeFRKata-E.png</IconFilename>
+            <InfoDescription>1600001433</InfoDescription>
+          </Standard>
+          <Effect>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001433</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>38995</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Allocation>Ship</Allocation>
+            <Niche>Nautics</Niche>
+            <ItemType>Captains</ItemType>
+            <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
+            <BarkPool>0</BarkPool>
+            <Rarity>Epic</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600001432</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>ShipBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001433</GUID>
+            <Name>CaptainConeFRKata-E ShipBuff</Name>
+            <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainConeFRKata-E.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001432</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <UnitUpgrade>
+            <AttackCone_CatapultModule>
+              <Value>50</Value>
+              <Percental>0</Percental>
+            </AttackCone_CatapultModule>
+            <AttackSpeedCatapultModulePercentualUpgrade>
+              <Value>33</Value>
+              <Percental>0</Percental>
+            </AttackSpeedCatapultModulePercentualUpgrade>
+            <AccuracyCatapultModuleUpgrage>
+              <Value>-25</Value>
+              <Percental>0</Percental>
+            </AccuracyCatapultModuleUpgrage>
+          </UnitUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+
+  </Group>
+
+</ModOps>
+

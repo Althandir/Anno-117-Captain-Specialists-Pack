@@ -30,7 +30,7 @@
             <Niche>Nautics</Niche>
             <ItemType>Captains</ItemType>
             <TradePrice><ModValue Insert="$TradePrice_Common"/></TradePrice>
-            <BarkPool>90847</BarkPool> <!-- <GUID>90847</GUID> -->
+            <BarkPool>90847</BarkPool>
             <Rarity>Common</Rarity>
           </Item>
           <Locked>
@@ -56,49 +56,18 @@
             <Name>CaptainArcherRange-C ShipBuff</Name>
             <IconFilename>data/base/graphics/icons/Captains-Pack/CaptainArcherRange-C.png</IconFilename>
           </Standard>
-          <HealthUpgrade>
-            <BaseHealthUpgrade>
-              <Value>0</Value>
-              <Percental>1</Percental>
-            </BaseHealthUpgrade>
-          </HealthUpgrade>
-          <VehicleUpgrade/>
-          <TradeShipUpgrade/>
           <Text>
             <OasisId>1600000228</OasisId>
           </Text>
           <Buff>
             <SourceCategory>Item</SourceCategory>
           </Buff>
-          <MovementUpgrade>
-            <BuffBaseSpeedUpgrade>
-              <Value>0</Value>
-              <Percental>0</Percental>
-            </BuffBaseSpeedUpgrade>
-          </MovementUpgrade>
-          <MaintenanceUpgrade>
-            <WorkforceMaintenanceFactorUpgrade>
-              <Value>0</Value>
-              <Percental>1</Percental>
-            </WorkforceMaintenanceFactorUpgrade>
-            <MaintenanceFactorUpgrade>
-              <Value>0</Value>
-              <Percental>1</Percental>
-            </MaintenanceFactorUpgrade>
-          </MaintenanceUpgrade>
           <UnitUpgrade>
             <DistanceAttackRangeArcherModulePercentualUpgrade>
               <Value>15</Value>
               <Percental>0</Percental>
             </DistanceAttackRangeArcherModulePercentualUpgrade>
           </UnitUpgrade>
-          <ItemContainerUpgrade>
-            <SlotCountUpgrade>
-              <Value>0</Value>
-              <Percental>0</Percental>
-            </SlotCountUpgrade>
-          </ItemContainerUpgrade>
-          <SellableUpgrade/>
         </Values>
       </Asset>
     </ModOp>
