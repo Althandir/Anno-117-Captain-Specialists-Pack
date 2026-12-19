@@ -94,30 +94,53 @@
       <LineId>1600000493</LineId>
     </Text>
 
-    <!-- Specialist CaptainArcherRange-C -->
+    <!-- Specialist CaptainConeKata-C -->
     <!-- Title -->
     <Text>
-      <Text>Ship Archer</Text>
+      <Text>Catapult Operator</Text>
       <LineId>1600001428</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>It's unclear whether he was trained to aim so well or if he's just drunk. &#xD;(Altdolphin-Captains-Pack)</Text>
+      <Text>Turns around the catapult more. &#xD;(Altdolphin-Captains-Pack)</Text>
       <LineId>1600001429</LineId>
     </Text>
 
-    <!-- Specialist CaptainArcherRange-C -->
+    <!-- Specialist CaptainConeScorp-C -->
     <!-- Title -->
     <Text>
-      <Text>Ship Archer</Text>
+      <Text>Scorpion Aligner</Text>
       <LineId>1600001430</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>It's unclear whether he was trained to aim so well or if he's just drunk. &#xD;(Altdolphin-Captains-Pack)</Text>
+      <Text>Helps with aligning the scorpions. &#xD;(Altdolphin-Captains-Pack)</Text>
       <LineId>1600001431</LineId>
     </Text>
 
+    <!-- Specialist CaptainConeFRKata-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Davidus Minimus, Unprecise Slinger</Text>
+      <LineId>1600001432</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"What? Missed? Then fire again!" &#xD;(Altdolphin-Captains-Pack)</Text>
+      <LineId>1600001433</LineId>
+    </Text>
+
+    <!-- Specialist CaptainConeFRScorp-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Massia Icta, Suppressionista</Text>
+      <LineId>1600001434</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Every arrow not fired is a wasted opporunitity!" &#xD;(Altdolphin-Captains-Pack)</Text>
+      <LineId>1600001435</LineId>
+    </Text>
 
   </ModOp>
 </ModOps>
