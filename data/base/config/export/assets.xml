@@ -16,6 +16,7 @@
   <Include File="items-epic/CaptainMoreSlots-E.xml" />
   <Include File="items-epic/CaptainConeFRKata-E.xml" />
   <Include File="items-epic/CaptainConeFRScorp-E.xml"/>
+  <Include File="items-epic/CaptainPirtilius-E.xml"/>
 
   <!-- Legendary Specialists -->
   <Include File="items-legendary/CaptainMoreSlots-L.xml" />
