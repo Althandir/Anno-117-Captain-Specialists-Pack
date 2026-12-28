@@ -59,7 +59,7 @@
           </Standard>
           <HealthUpgrade>
             <BaseHealthUpgrade>
-              <Value>350</Value>
+              <Value>300</Value>
               <Percental>0</Percental>
             </BaseHealthUpgrade>
           </HealthUpgrade>
@@ -85,6 +85,12 @@
               <Percental>0</Percental>
             </SlotCountUpgrade>
           </ItemContainerUpgrade>
+          <MaintenanceUpgrade>
+            <MaintenanceFactorUpgrade>
+              <Value>50</Value>
+              <Percental>1</Percental>
+            </MaintenanceFactorUpgrade>
+          </MaintenanceUpgrade>
         </Values>
       </Asset>
     </ModOp>

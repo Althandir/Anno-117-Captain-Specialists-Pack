@@ -100,7 +100,7 @@
           </Buff>
           <MovementUpgrade>
             <BuffReduceNegativeWindImpactUpgrade>
-              <Value>25</Value>
+              <Value>33</Value>
               <Percental>0</Percental>
             </BuffReduceNegativeWindImpactUpgrade>
             <BuffBaseSpeedUpgrade>
@@ -116,7 +116,7 @@
           </MaintenanceUpgrade>
           <ItemContainerUpgrade>
             <SlotCountUpgrade>
-              <Value>-3</Value>
+              <Value>-2</Value>
               <Percental>0</Percental>
             </SlotCountUpgrade>
           </ItemContainerUpgrade>
@@ -135,7 +135,7 @@
           </Standard>
           <HealthUpgrade>
             <BaseHealthUpgrade>
-              <Value>200</Value>
+              <Value>300</Value>
               <Percental>1</Percental>
             </BaseHealthUpgrade>
           </HealthUpgrade>
@@ -147,7 +147,7 @@
           </Buff>
           <MovementUpgrade>
             <BuffReduceNegativeWindImpactUpgrade>
-              <Value>75</Value>
+              <Value>100</Value>
               <Percental>0</Percental>
             </BuffReduceNegativeWindImpactUpgrade>
             <BuffBaseSpeedUpgrade>
@@ -163,7 +163,7 @@
           </MaintenanceUpgrade>
           <ItemContainerUpgrade>
             <SlotCountUpgrade>
-              <Value>-3</Value>
+              <Value>-2</Value>
               <Percental>0</Percental>
             </SlotCountUpgrade>
           </ItemContainerUpgrade>
