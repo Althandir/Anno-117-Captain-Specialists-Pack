@@ -59,7 +59,7 @@
           </Standard>
           <HealthUpgrade>
             <BaseHealthUpgrade>
-              <Value>300</Value>
+              <Value>150</Value>
               <Percental>0</Percental>
             </BaseHealthUpgrade>
           </HealthUpgrade>
