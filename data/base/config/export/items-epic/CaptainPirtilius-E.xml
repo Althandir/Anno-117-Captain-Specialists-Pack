@@ -87,7 +87,7 @@
           </ItemContainerUpgrade>
           <MaintenanceUpgrade>
             <MaintenanceFactorUpgrade>
-              <Value>50</Value>
+              <Value>75</Value>
               <Percental>1</Percental>
             </MaintenanceFactorUpgrade>
           </MaintenanceUpgrade>
