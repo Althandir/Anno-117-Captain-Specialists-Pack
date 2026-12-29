@@ -59,8 +59,8 @@
           </Standard>
           <HealthUpgrade>
             <BaseHealthUpgrade>
-              <Value>150</Value>
-              <Percental>0</Percental>
+              <Value>25</Value>
+              <Percental>1</Percental>
             </BaseHealthUpgrade>
           </HealthUpgrade>
           <Text>
@@ -71,11 +71,11 @@
           </Buff>
           <MovementUpgrade>
             <BuffBaseSpeedUpgrade>
-              <Value>10</Value>
+              <Value>7</Value>
               <Percental>0</Percental>
             </BuffBaseSpeedUpgrade>
             <BuffTransferSpeedUpgrade>
-              <Value>20</Value>
+              <Value>15</Value>
               <Percental>0</Percental>
             </BuffTransferSpeedUpgrade>
           </MovementUpgrade>
